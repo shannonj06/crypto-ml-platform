@@ -1,37 +1,37 @@
-# Crypto Outlook — 2026-11-25
+# Crypto Outlook — 2026-11-28
 
-*Generated 2026-11-25T21:04:32+00:00 · 7-day horizon*
+*Generated 2026-11-28T19:33:38+00:00 · 7-day horizon*
 
 ## Price outlook (btc / eth / sol)
 
 | Asset | Price now | Likely range | Chance up |
 |-------|-----------|--------------|-----------|
-| BTC | $59,832 | $55,667 – $65,007 | 51% |
-| ETH | $1,680 | $1,524 – $1,881 | 51% |
-| SOL | $70 | $64 – $79 | 50% |
+| BTC | $59,923 | $56,003 – $64,637 | 51% |
+| ETH | $1,662 | $1,520 – $1,844 | 51% |
+| SOL | $72 | $66 – $80 | 50% |
 
-*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-11-24.*
+*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-11-27.*
 
 ## Polymarket signals
 
-Showing the top 15 of 76 actionable markets (195 priced in total — see the JSON for all).
+Showing the top 15 of 78 actionable markets (174 priced in total — see the JSON for all).
 
 | Market | Our prob | Market prob | Edge | Action | Bet |
 |--------|----------|-------------|------|--------|-----|
-| Will Ethereum reach $1,700 on November 25? | 30% | 82% | -52% | NO | $50 |
-| Will Bitcoin reach $62,000 November 23-29? | 27% | 62% | -36% | NO | $50 |
-| Will Ethereum reach $1,700 November 23-29? | 59% | 94% | -35% | NO | $50 |
-| Will Bitcoin reach $62,500 in November? | 25% | 57% | -32% | NO | $50 |
-| Will Ethereum reach $1,700 in November? | 63% | 95% | -32% | NO | $50 |
-| Will Bitcoin reach $61,000 on November 25? | 16% | 45% | -28% | NO | $50 |
-| Will the price of Bitcoin be above $60,000 on N... | 42% | 63% | -21% | NO | $50 |
-| Will the price of Bitcoin be between $58,000 an... | 50% | 32% | +19% | YES | $50 |
-| Will the price of Solana be above $70 on Novemb... | 42% | 61% | -19% | NO | $50 |
-| Will Bitcoin dip to $57,500 in November? | 25% | 44% | -19% | NO | $50 |
-| Will Ethereum reach $1,800 in November? | 20% | 39% | -18% | NO | $50 |
-| Will Ethereum dip to $1,600 in November? | 27% | 46% | -18% | NO | $50 |
-| Will Bitcoin reach $64,000 November 23-29? | 10% | 28% | -17% | NO | $50 |
-| Will Ethereum dip to $1,600 November 23-29? | 24% | 40% | -17% | NO | $50 |
-| Will Bitcoin dip to $58,000 November 23-29? | 28% | 44% | -17% | NO | $50 |
+| Will Solana dip to $70 November 23-29? | 15% | 86% | -71% | NO | $50 |
+| Will Solana dip to $70 in November? | 27% | 89% | -62% | NO | $50 |
+| Will Solana dip to $70 on November 28? | 15% | 70% | -54% | NO | $50 |
+| Will Ethereum dip to $1,600 in November? | 17% | 56% | -40% | NO | $50 |
+| Will Ethereum dip to $1,600 November 23-29? | 8% | 42% | -34% | NO | $50 |
+| Will Bitcoin dip to $58,000 November 23-29? | 6% | 40% | -33% | NO | $50 |
+| Will Bitcoin dip to $57,500 in November? | 9% | 40% | -31% | NO | $50 |
+| Will the price of Solana be above $70 on Novemb... | 85% | 60% | +25% | YES | $50 |
+| Will the price of Solana be between $60 and $70... | 15% | 40% | -24% | NO | $50 |
+| Will the price of Solana be between $70 and $80... | 84% | 60% | +24% | YES | $50 |
+| Will the price of Solana be between $60 and $70... | 22% | 46% | -23% | NO | $50 |
+| Will the price of Solana be above $70 on Novemb... | 78% | 55% | +23% | YES | $50 |
+| Will the price of Solana be between $70 and $80... | 76% | 54% | +22% | YES | $50 |
+| Will Bitcoin reach $60,000 November 23-29? | 46% | 66% | -20% | NO | $50 |
+| Will the price of Bitcoin be above $60,000 on N... | 46% | 26% | +20% | YES | $50 |
 
 *Bet sizes assume a $1,000 bankroll, quarter-Kelly. This is not cleared for real money — see the gates in trading/.*

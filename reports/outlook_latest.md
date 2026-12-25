@@ -1,37 +1,37 @@
-# Crypto Outlook — 2026-12-22
+# Crypto Outlook — 2026-12-25
 
-*Generated 2026-12-22T18:46:26+00:00 · 7-day horizon*
+*Generated 2026-12-25T18:20:37+00:00 · 7-day horizon*
 
 ## Price outlook (btc / eth / sol)
 
 | Asset | Price now | Likely range | Chance up |
 |-------|-----------|--------------|-----------|
-| BTC | $45,048 | $39,965 – $50,989 | 50% |
-| ETH | $1,487 | $1,331 – $1,689 | 50% |
-| SOL | $58 | $52 – $67 | 49% |
+| BTC | $49,213 | $43,558 – $55,950 | 51% |
+| ETH | $1,561 | $1,403 – $1,761 | 50% |
+| SOL | $61 | $55 – $70 | 50% |
 
-*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-12-21.*
+*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-12-24.*
 
 ## Polymarket signals
 
-Showing the top 15 of 73 actionable markets (252 priced in total — see the JSON for all).
+Showing the top 15 of 55 actionable markets (202 priced in total — see the JSON for all).
 
 | Market | Our prob | Market prob | Edge | Action | Bet |
 |--------|----------|-------------|------|--------|-----|
-| Will Bitcoin reach $46,000 December 21-27? | 54% | 80% | -26% | NO | $50 |
-| Will Ethereum dip to $1,400 in December? | 37% | 64% | -26% | NO | $50 |
-| Will Ethereum dip to $1,400 December 21-27? | 26% | 48% | -23% | NO | $50 |
-| Will Solana dip to $50 by December 31, 2026? | 10% | 26% | -16% | NO | $50 |
-| Will Solana dip to $50 in December? | 10% | 26% | -16% | NO | $50 |
-| Will Solana reach $60 December 21-27? | 45% | 60% | -15% | NO | $50 |
-| Will Bitcoin dip to $44,000 December 21-27? | 52% | 66% | -15% | NO | $50 |
-| Will Solana reach $60 in December? | 56% | 71% | -15% | NO | $48 |
-| Will Bitcoin reach $46,000 on December 22? | 22% | 36% | -14% | NO | $50 |
-| Will Bitcoin reach $47,500 in December? | 44% | 58% | -14% | NO | $50 |
-| Will Ethereum reach $1,500 December 21-27? | 67% | 80% | -13% | NO | $37 |
-| Will Ethereum dip to $1,300 in December? | 15% | 27% | -12% | NO | $50 |
-| Will Solana dip to $50 December 21-27? | 4% | 16% | -12% | NO | $50 |
-| Will the price of Bitcoin be between $46,000 an... | 18% | 30% | -11% | NO | $50 |
-| Will the price of Solana be above $55 on Decemb... | 77% | 66% | +11% | YES | $50 |
+| Will Bitcoin reach $50,000 December 21-27? | 42% | 78% | -36% | NO | $50 |
+| Will Ethereum reach $1,600 in December? | 55% | 84% | -29% | NO | $50 |
+| Will Solana dip to $60 in December? | 58% | 84% | -26% | NO | $50 |
+| Will Bitcoin reach $50,000 in December? | 64% | 88% | -24% | NO | $50 |
+| Will the price of Bitcoin be above $48,000 on D... | 73% | 86% | -13% | NO | $34 |
+| Will Ethereum dip to $1,500 in December? | 40% | 52% | -13% | NO | $50 |
+| Will the price of Bitcoin be between $48,000 an... | 38% | 50% | -12% | NO | $50 |
+| Will Bitcoin dip to $48,000 on December 25? | 20% | 8% | +12% | YES | $29 |
+| Will Solana dip to $60 on December 25? | 24% | 36% | -12% | NO | $50 |
+| Will the price of Bitcoin be above $48,000 on D... | 80% | 92% | -12% | NO | $28 |
+| Will Bitcoin dip to $47,500 in December? | 47% | 57% | -11% | NO | $42 |
+| Will Ethereum reach $1,700 in December? | 19% | 30% | -10% | NO | $50 |
+| Will Bitcoin dip to $48,000 December 21-27? | 32% | 42% | -10% | NO | $50 |
+| Will the price of Ethereum be above $1,500 on D... | 84% | 93% | -9% | NO | $21 |
+| Will the price of Bitcoin be between $50,000 an... | 21% | 29% | -8% | NO | $50 |
 
 *Bet sizes assume a $1,000 bankroll, quarter-Kelly. This is not cleared for real money — see the gates in trading/.*

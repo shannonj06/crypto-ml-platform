@@ -1,37 +1,37 @@
-# Crypto Outlook — 2026-12-31
+# Crypto Outlook — 2027-01-01
 
-*Generated 2026-12-31T19:31:31+00:00 · 7-day horizon*
+*Generated 2027-01-01T19:28:16+00:00 · 7-day horizon*
 
 ## Price outlook (btc / eth / sol)
 
 | Asset | Price now | Likely range | Chance up |
 |-------|-----------|--------------|-----------|
-| BTC | $50,000 | $44,997 – $55,773 | 51% |
-| ETH | $1,596 | $1,453 – $1,774 | 50% |
-| SOL | $60 | $55 – $68 | 50% |
+| BTC | $49,383 | $44,612 – $54,825 | 51% |
+| ETH | $1,600 | $1,461 – $1,771 | 50% |
+| SOL | $60 | $55 – $67 | 50% |
 
-*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-12-30.*
+*Range is the 10th–90th percentile of 7-day Monte Carlo paths. Based on prices through 2026-12-31.*
 
 ## Polymarket signals
 
-Showing the top 15 of 69 actionable markets (148 priced in total — see the JSON for all).
+Showing the top 15 of 74 actionable markets (187 priced in total — see the JSON for all).
 
 | Market | Our prob | Market prob | Edge | Action | Bet |
 |--------|----------|-------------|------|--------|-----|
-| Will Bitcoin dip to $48,000 December 28-January 3? | 24% | 55% | -30% | NO | $50 |
-| Will the price of Solana be between $60 and $70... | 61% | 34% | +26% | YES | $50 |
-| Will the price of Bitcoin be above $50,000 on J... | 49% | 24% | +26% | YES | $50 |
-| Will the price of Solana be above $60 on Januar... | 61% | 36% | +26% | YES | $50 |
-| Will the price of Solana be between $50 and $60... | 39% | 64% | -25% | NO | $50 |
-| Will the price of Bitcoin be between $48,000 an... | 42% | 62% | -20% | NO | $50 |
-| Will Ethereum reach $1,600 December 28-January 3? | 66% | 86% | -20% | NO | $50 |
-| Will Bitcoin reach $50,000 in December? | 49% | 30% | +20% | YES | $50 |
-| Will the price of Bitcoin be above $50,000 on J... | 51% | 32% | +19% | YES | $50 |
-| Will the price of Bitcoin be above $50,000 on J... | 52% | 33% | +19% | YES | $50 |
-| Will the price of Solana be between $60 and $70... | 57% | 38% | +19% | YES | $50 |
-| Will the price of Solana be between $50 and $60... | 42% | 61% | -19% | NO | $50 |
-| Will the price of Solana be above $60 on Januar... | 57% | 39% | +18% | YES | $50 |
-| Will the price of Solana be between $50 and $60... | 42% | 60% | -18% | NO | $50 |
-| Will the price of Bitcoin be between $50,000 an... | 39% | 21% | +18% | YES | $50 |
+| Will the price of Solana be above $60 on Januar... | 44% | 70% | -27% | NO | $50 |
+| Will the price of Solana be between $50 and $60... | 56% | 30% | +27% | YES | $50 |
+| Will the price of Solana be between $60 and $70... | 44% | 70% | -26% | NO | $50 |
+| Will Bitcoin dip to $48,000 December 28-January 3? | 26% | 48% | -22% | NO | $50 |
+| Will Ethereum dip to $1,600 December 28-January 3? | 62% | 83% | -21% | NO | $50 |
+| Will the price of Solana be between $50 and $60... | 54% | 36% | +18% | YES | $50 |
+| Will the price of Solana be between $60 and $70... | 46% | 62% | -17% | NO | $50 |
+| Will the price of Solana be above $60 on Januar... | 46% | 63% | -17% | NO | $50 |
+| Will Ethereum reach $1,700 in January? | 59% | 76% | -17% | NO | $50 |
+| Will the price of Bitcoin be between $48,000 an... | 57% | 74% | -16% | NO | $50 |
+| Will the price of Bitcoin be between $48,000 an... | 42% | 58% | -16% | NO | $50 |
+| Will the price of Bitcoin be above $50,000 on J... | 29% | 14% | +16% | YES | $42 |
+| Will Bitcoin reach $50,000 on January 1? | 29% | 14% | +15% | YES | $41 |
+| Will Solana dip to $50 in January? | 20% | 34% | -14% | NO | $50 |
+| Will Ethereum reach $1,800 in January? | 38% | 52% | -14% | NO | $50 |
 
 *Bet sizes assume a $1,000 bankroll, quarter-Kelly. This is not cleared for real money — see the gates in trading/.*
